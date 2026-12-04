@@ -1,0 +1,5 @@
+B:\Lab3_MarkdownLaTeX_Podbereznikov\FormatDemoApp\obj\Debug\net8.0\FormatDemoApp.GeneratedMSBuildEditorConfig.editorconfig
+B:\Lab3_MarkdownLaTeX_Podbereznikov\FormatDemoApp\obj\Debug\net8.0\FormatDemoApp.AssemblyInfoInputs.cache
+B:\Lab3_MarkdownLaTeX_Podbereznikov\FormatDemoApp\obj\Debug\net8.0\FormatDemoApp.AssemblyInfo.cs
+B:\Lab3_MarkdownLaTeX_Podbereznikov\FormatDemoApp\obj\Debug\net8.0\FormatDemoApp.csproj.CoreCompileInputs.cache
+B:\Lab3_MarkdownLaTeX_Podbereznikov\FormatDemoApp\obj\Debug\net8.0\FormatDemoApp.sourcelink.json
