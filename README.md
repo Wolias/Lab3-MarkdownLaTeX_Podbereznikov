@@ -52,7 +52,7 @@ LaTeX	Формулы	В процессе
 Изображение
 
 Ссылки
-readmeFinalPushLab3_Podbereznikov
+![Скриншот финального пуша] readmeFinalPushLab3_Podbereznikov.png
 
 Внешняя ссылка: Официальный сайт Markdown
 Внутренняя ссылка: Вернуться к содержанию
